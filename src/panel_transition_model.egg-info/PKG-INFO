@@ -1,0 +1,10 @@
+Metadata-Version: 2.4
+Name: panel-transition-model
+Version: 0.1.0
+Summary: Finite-state ordinal transition models with FIML and EM
+Requires-Python: >=3.11
+Requires-Dist: numpy>=2.0
+Requires-Dist: pandas>=2.0
+Requires-Dist: patsy>=1.0
+Requires-Dist: scipy>=1.14
+Requires-Dist: statsmodels>=0.14
